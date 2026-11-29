@@ -214,3 +214,5 @@ Use `python -m agentgate ...` from the project folder, or `pip install -e .` to 
 - No live dashboard or OpenTelemetry export. The report is one static HTML file.
 - Refusal fallbacks are off on purpose. A fallback would let a different model answer, and the harness must know which model produced each score. A refusal is recorded as its own status.
 - Prices are a table in `agentgate/pricing.py`, checked on 2026-11-03. Update them when they change.
+
+Developed with AI assistance (Claude Code).
